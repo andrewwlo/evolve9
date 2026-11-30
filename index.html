@@ -6,7 +6,7 @@
 <title>Evolution in Nine Letters</title>
 <meta name="description" content="Type nine letters and watch Darwinian, Lamarckian and agent-directed evolution race to spell CAPMLIVES, side by side, with exact theory beside every simulation. An interactive illustration with the cover art of Adaptive Markets, by Andrew W. Lo.">
 <!--
-  Evolution in Nine Letters, version 1.0 (November 29, 2026)
+  Evolution in Nine Letters, version 1.1 (November 29, 2026)
   © 2026 by Andrew W. Lo, All Rights Reserved. No license is granted to copy, modify or redistribute this page.
   Everyone is welcome to use it in teaching and to link to it. For any other use, write to evolve9@mit.edu.
   The page asks no other site for anything: its images, typefaces and Excel library come with it. The typefaces
@@ -590,9 +590,9 @@ footer .copyright { margin: 0; }
         <legend><span class="key-dot"></span>Lamarckian: chance that the adult changes each wrong letter</legend>
         <div class="seg" id="seg-pl">
           <button type="button" data-v="0.05" aria-pressed="false">5%</button>
-          <button type="button" data-v="0.1" aria-pressed="false">10%</button>
+          <button type="button" data-v="0.1" aria-pressed="true">10%</button>
           <button type="button" data-v="0.25" aria-pressed="false">25%</button>
-          <button type="button" data-v="0.5" aria-pressed="true">50%</button>
+          <button type="button" data-v="0.5" aria-pressed="false">50%</button>
           <button type="button" data-v="0.75" aria-pressed="false">75%</button>
           <button type="button" data-v="1" aria-pressed="false">100%</button>
           <button type="button" data-v="custom" aria-pressed="false" aria-controls="pl-custom-row">Other</button>
@@ -607,9 +607,9 @@ footer .copyright { margin: 0; }
         <legend><span class="key-dot"></span>Agent-directed: chance that the adult puts each wrong letter right</legend>
         <div class="seg" id="seg-pa">
           <button type="button" data-v="0.05" aria-pressed="false">5%</button>
-          <button type="button" data-v="0.1" aria-pressed="false">10%</button>
+          <button type="button" data-v="0.1" aria-pressed="true">10%</button>
           <button type="button" data-v="0.25" aria-pressed="false">25%</button>
-          <button type="button" data-v="0.5" aria-pressed="true">50%</button>
+          <button type="button" data-v="0.5" aria-pressed="false">50%</button>
           <button type="button" data-v="0.75" aria-pressed="false">75%</button>
           <button type="button" data-v="1" aria-pressed="false">100%</button>
           <button type="button" data-v="custom" aria-pressed="false" aria-controls="pa-custom-row">Other</button>
@@ -722,7 +722,7 @@ footer .copyright { margin: 0; }
 
   <section class="wrap" aria-labelledby="climb-h">
     <h2 id="climb-h">The climb</h2>
-    <p class="lede">Letters matched in each generation. The generation axis is logarithmic, because the three kinds of evolution finish orders of magnitude apart.</p>
+    <p class="lede">Letters matched in each generation. The generation axis is logarithmic, because the three kinds of evolution can finish orders of magnitude apart.</p>
     <div class="figure">
       <ul class="legend" aria-hidden="true">
         <li data-m="darwin"><span class="key-line"></span>Darwinian</li>
@@ -862,8 +862,10 @@ footer .copyright { margin: 0; }
           <li><strong>Selection.</strong> The child with the most letters in the right place survives, with ties broken at random, and becomes the next adult.</li>
         </ol>
         <p>A run ends when a child that spells the target is born. If the adult completes the word in its own draw, the run ends only if a child inherits it intact.</p>
+        <h3>The opening settings</h3>
+        <p>The page opens with <var>p<sub>L</sub></var> = <var>p<sub>A</sub></var> = 10%. With 10 children and a 1% chance of a copying error that is <var>N</var>&nbsp;&times;&nbsp;<var>&mu;</var>: on average the adult then changes as many incorrect letters in a generation as copying errors do across all of its children. So the Lamarckian adult doubles the supply of blind changes to incorrect letters, and the Lamarckian race takes about half as long as the Darwinian one. The agent-directed adult makes the same number of changes, and every one of them is right.</p>
         <h3>Two identities</h3>
-        <p>A Lamarckian change lands on the correct letter one time in 25. So Lamarckian evolution with <var>p<sub>L</sub></var> and agent-directed evolution with <var>p<sub>A</sub></var> = <var>p<sub>L</sub></var>/25 take the same number of generations, in distribution (two particular races will still differ). Knowing the right letter makes a change 25 times as likely to succeed, because a blind change can land on any of 25 letters and only one of them is right. That is a statement about a single change, not about the whole wait: how many times as fast agent-directed evolution is than Lamarckian at equal chances depends on the settings (26 times at 50% with the settings this page opens with). And with <var>p<sub>L</sub></var> = 0 or <var>p<sub>A</sub></var> = 0 either one is the Darwinian case.</p>
+        <p>A Lamarckian change lands on the correct letter one time in 25. So Lamarckian evolution with <var>p<sub>L</sub></var> and agent-directed evolution with <var>p<sub>A</sub></var> = <var>p<sub>L</sub></var>/25 take the same number of generations, in distribution (two particular races will still differ). Knowing the right letter makes a change 25 times as likely to succeed, because a blind change can land on any of 25 letters and only one of them is right. That is a statement about a single change, not about the whole wait: how many times as fast agent-directed evolution is than Lamarckian at equal chances depends on the settings (14 times at 10% with the settings this page opens with). And with <var>p<sub>L</sub></var> = 0 or <var>p<sub>A</sub></var> = 0 either one is the Darwinian case.</p>
         <h3>The precedent</h3>
         <p>The Darwinian race follows the "weasel" program in Richard Dawkins's <cite>The Blind Watchmaker</cite> (1986, chapter 3): copy a string of letters with occasional errors, keep the copy closest to a target phrase, and repeat. Dawkins used it to show how much faster cumulative selection is than drawing whole phrases at random, and he pointed out himself where it misleads: natural selection has no target, only whatever survives and breeds now. The fixed target is kept here because it puts the three kinds of evolution on one scale.</p>
       </div>
@@ -1067,7 +1069,7 @@ SOFTWARE.
         </details>
       </div>
     </div>
-    <p class="foot__version">Version 1.0, November 29, 2026</p>
+    <p class="foot__version">Version 1.1, November 29, 2026</p>
     <p class="copyright">&copy; 2026 by Andrew W. Lo, All Rights Reserved</p>
   </div>
 </footer>
@@ -1534,7 +1536,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Evo;
 (function () {
   'use strict';
 
-  var SITE = {"version": "1.0", "released": "November 29, 2026", "feedback": "evolve9@mit.edu"}; // this version of the page, and where feedback goes (src/site.json)
+  var SITE = {"version": "1.1", "released": "November 29, 2026", "feedback": "evolve9@mit.edu"}; // this version of the page, and where feedback goes (src/site.json)
 
   var $ = function (id) { return document.getElementById(id); };
   var WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
@@ -1599,7 +1601,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Evo;
   /* ---------- state ---------- */
   var S = {
     start: 'TJIXOMSFZ', target: 'CAPMLIVES', mu: 0.01, N: 10, selection: true, cap: 10000, seedText: '',
-    pL: 0.5, pA: 0.5,   // the adult's draw: Lamarckian chance of a change, agent-directed chance of a correction
+    pL: 0.1, pA: 0.1,   // the adult's draw: Lamarckian chance of a change, agent-directed chance of a correction. 10% is N x mu at the
+                        // opening settings: the adult then changes as many incorrect letters as copying errors do across its children
     speed: 1,
     th: {}, thF: {}, dist: {}, q: {}, thKey: '',
     run: null,
@@ -2549,10 +2552,14 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Evo;
       svg('text', { x: 0, y: 12 }, gStatic).textContent = 'Share of runs';
       var span = B.regular * B.width, xStep = Math.max(1, niceStep(span, W < 420 ? 4 : 6)), spanPx = band * B.regular;
       if (span <= 12) xStep = Math.max(1, Math.round(xStep));
+      /* The last bar, for the stragglers, has a label of its own at the right-hand end ("1,000+"). A tick whose
+         number would run into that label is left out, the tick at the same value among them. */
+      var CH = 6.2, overText = B.over ? int(B.edge) + '+' : '', overLeft = W - mg.r - overText.length * CH - 8;
       for (var g = 0; g <= span + 1e-9; g += xStep) {
         if (B.over && span - g < xStep * 0.45 && g < span) continue; // leave room for the last bar's own label
         if (g === span && !B.over && B.width === 1) continue;
         var px = B.width === 1 ? x(g) + band / 2 : mg.l + spanPx * g / span; // one generation to a bar: label the bar itself
+        if (B.over && g > 0 && px + int(g).length * CH / 2 > overLeft) continue;
         svg('line', { 'class': 'axis', x1: px, x2: px, y1: y(0), y2: y(0) + 5 }, gStatic);
         svg('text', { x: px, y: y(0) + 21, 'text-anchor': g === 0 && B.width > 1 ? 'start' : 'middle' }, gStatic).textContent = int(g);
       }
@@ -3304,7 +3311,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Evo;
 
   /* ---------- keep a viewer's settings across a republish ---------- */
   function snapshot() {
-    return { start: S.start, target: S.target, mu: S.mu, N: S.N, selection: S.selection, cap: S.cap, seedText: S.seedText, speed: S.speed, pL: S.pL, pA: S.pA, bell: bell.isOn() };
+    return { version: SITE.version, start: S.start, target: S.target, mu: S.mu, N: S.N, selection: S.selection, cap: S.cap, seedText: S.seedText, speed: S.speed, pL: S.pL, pA: S.pA, bell: bell.isOn() };
   }
   function restore(d) {
     if (!d || typeof d !== 'object') return;
@@ -3312,8 +3319,12 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Evo;
     if (t.length >= MIN_L) S.target = t;
     if (typeof d.start === 'string') S.start = cleanWord(d.start, L());
     if (typeof d.mu === 'number' && d.mu >= 0 && d.mu <= 1) S.mu = d.mu;
-    if (typeof d.pL === 'number' && d.pL >= 0 && d.pL <= 1) S.pL = d.pL;
-    if (typeof d.pA === 'number' && d.pA >= 0 && d.pA <= 1) S.pA = d.pA;
+    /* The chances the page opens with changed in version 1.1, from 50% to 10%. Settings kept by another version of
+       the page therefore do not bring its p_L and p_A back: a viewer who had the page open across the change
+       sees the new opening values, with the rest of their settings as they left them. */
+    var same = d.version === SITE.version;
+    if (same && typeof d.pL === 'number' && d.pL >= 0 && d.pL <= 1) S.pL = d.pL;
+    if (same && typeof d.pA === 'number' && d.pA >= 0 && d.pA <= 1) S.pA = d.pA;
     if (typeof d.N === 'number' && d.N >= 1 && d.N <= 1000) S.N = Math.round(d.N);
     if (typeof d.selection === 'boolean') S.selection = d.selection;
     if ([1000, 10000, 100000].indexOf(d.cap) >= 0) S.cap = d.cap;
