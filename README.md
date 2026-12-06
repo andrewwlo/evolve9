@@ -2,7 +2,7 @@
 
 Type any nine letters and watch evolution spell CAPMLIVES.
 
-**Open the page:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+**Open the page:** https://andrewwlo.github.io/evolve9/
 
 An interactive illustration with the cover art of *Adaptive Markets*, by Andrew W. Lo. It runs one kind of evolution on its own, or races up to three side by side from the same nine letters, with exact theory beside every simulation.
 
